@@ -5,6 +5,7 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
+| `team_id`           | integer    |foreign_key |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -55,7 +56,6 @@
 | `name`        | string    | not null              |
 | `description` | string    |                       |
 | `project_id`       | integer   | not null, unique, foreign key |
-| `teammate_id`      | integer   | not null, foreign key         |
+
 
 * `project_id` references `projects`
-* `teammate_id` reference `users`
