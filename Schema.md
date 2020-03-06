@@ -55,7 +55,4 @@
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null              |
 | `description` | string    |                       |
-| `project_id`       | integer   | not null, unique, foreign key |
 
-
-* `project_id` references `projects`
