@@ -34,11 +34,11 @@
 | `column name` | `data type` | `details`               |
 |-------------|-----------|----------------------------------------|
 | `id`          | integer   | not null, primary key                  |
-| `title`       | string    | not null, indexed, unique              |
+| `title`       | string    | not null, indexed              |
 | `description` | text      | not null                               |
-| `author_id`   | integer   | not null, indexed, unique, foreign key |
-| `project_id`  | integer   | not null, indexed, unique, foreign key |
-| `assignee_id` | integer   | not null, foreign key                  |                             |
+| `author_id`   | integer   | not null, indexed, foreign key |
+| `project_id`  | integer   | not null, indexed, foreign key |
+| `assignee_id` | integer   | not null, indexed, foreign key                  |                             |
 | `completed`   | boolean   | not null                               |
 | `start_date`  | t.date  | not null                                       |
 | `end_date`    | t.date  | not null                               |
